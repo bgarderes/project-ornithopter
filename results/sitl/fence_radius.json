@@ -1,0 +1,126 @@
+{
+ "passed": true,
+ "radius_at_rtl": 405.0106560109677,
+ "radius_after": 48.01348449634822,
+ "name": "fence_radius",
+ "crashed": false,
+ "drop": null,
+ "max_radius": 443.62837682635757,
+ "max_height": 76.52774764479443,
+ "min_airspeed": 12.282871030365744,
+ "events": [
+  [
+   3.8,
+   "Flight plan received"
+  ],
+  [
+   4.1,
+   "MODE RTL"
+  ],
+  [
+   4.1,
+   "MODE FBWA"
+  ],
+  [
+   8.8,
+   "Arm: Accels inconsistent"
+  ],
+  [
+   8.8,
+   "Arm: AHRS: waiting for home"
+  ],
+  [
+   8.8,
+   "Arm: Fence requires position"
+  ],
+  [
+   9.1,
+   "GPS 1: probing for u-blox at 230400 baud"
+  ],
+  [
+   9.1,
+   "GPS 1: detected u-blox"
+  ],
+  [
+   10.3,
+   "EKF3 IMU0 initialised"
+  ],
+  [
+   10.3,
+   "EKF3 IMU1 initialised"
+  ],
+  [
+   12.2,
+   "EKF3 IMU0 tilt alignment complete"
+  ],
+  [
+   12.2,
+   "EKF3 IMU1 tilt alignment complete"
+  ],
+  [
+   12.3,
+   "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  ],
+  [
+   12.3,
+   "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  ],
+  [
+   15.8,
+   "Arm: Gyros inconsistent"
+  ],
+  [
+   20.5,
+   "EKF3 IMU0 origin set"
+  ],
+  [
+   20.5,
+   "EKF3 IMU1 origin set"
+  ],
+  [
+   20.5,
+   "EKF3 IMU0 is using GPS"
+  ],
+  [
+   20.6,
+   "EKF3 IMU1 is using GPS"
+  ],
+  [
+   20.6,
+   "AHRS: EKF3 active"
+  ],
+  [
+   20.6,
+   "Field Elevation Set: 584m"
+  ],
+  [
+   22.8,
+   "Arm: Gyros inconsistent"
+  ],
+  [
+   29.8,
+   "Max Alt and Circle fences auto-enabled"
+  ],
+  [
+   29.8,
+   "Throttle armed"
+  ],
+  [
+   31.7,
+   "Autoland direction= 0"
+  ],
+  [
+   58.4,
+   "MODE RTL"
+  ],
+  [
+   58.4,
+   "Circle fence breached"
+  ],
+  [
+   58.4,
+   "Manual recovery started"
+  ]
+ ],
+ "log_dir": "sitl_fence_radius_jtsjp7hx"
+}

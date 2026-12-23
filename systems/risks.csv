@@ -1,0 +1,15 @@
+id,risk,likelihood_1_5,impact_1_5,mitigation,trigger
+K1,New pilot crashes the only airframe,4,4,Experienced pilot flies maiden; simulator hours; spare panels,Fewer than 10 simulator hours by week 9
+K2,Printed airframe overweight,4,3,Weigh print coupons before CAD freeze,Airframe forecast above 850 g
+K3,Propulsive efficiency below assumption,3,4,Thrust-stand test and prop swap,Loiter power above 69 W
+K4,Flight controller lacks a needed firmware feature,1,3,Stock feature list checked 2026-12-22; recheck on the version flashed; H743 fallback,Any missing feature
+K5,Camera images unusable for mapping,3,3,Ground and pole test before CDR,Stitching fails on test set
+K6,Payload hits a person or property,1,5,Soft payload; cleared zone; spotter; release interlock,Anyone inside the zone
+K7,Battery fire,1,5,Finished pack; supervised charging; fire-safe container,Swelling or damage
+K8,PLA softens in heat,3,3,Light colour; no car storage,Visible warp
+K9,Part unavailable or restricted,4,3,Many parts were sold out on 2026-12-22; bays accept the listed alternates; buy the flight controller first,Lead time over 3 weeks
+K10,MATLAB licence expired so Simulink model is unavailable,5,2,Python 6-DOF used instead; Simulink added if renewed,
+K11,Cost limit exceeded once tax and shipping are added,4,2,Remote ID module dropped (2026-12-22); wait for the 48 USD flight controller; defer airspeed sensor,Quotes total above 700 USD
+K12,Flying outside an FAA-recognized area without Remote ID,2,4,Confirm the site and its boundary on faa.gov; shrink the survey field and fence to fit; otherwise buy the module,Site not confirmed or smaller than the fence
+K13,Printed wing twists too easily and flutters,2,5,Glue and tape every skin joint; G5b twist test before flight; top speed 20 m/s,Twist above 3.5 deg in G5b
+K14,Hand launch too slow,3,4,Throttle first; into wind; dummy practice; running start,Practice throws below 6 m/s

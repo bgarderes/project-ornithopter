@@ -1,0 +1,146 @@
+{
+ "passed": true,
+ "seconds_to_rtl": 3.116666666663832,
+ "distance_after_60s": 47.93974785066501,
+ "name": "rc_auto",
+ "crashed": false,
+ "drop": null,
+ "max_radius": 171.71549005627617,
+ "max_height": 61.005912795178546,
+ "min_airspeed": 11.451800631551798,
+ "events": [
+  [
+   3.7,
+   "Flight plan received"
+  ],
+  [
+   4.0,
+   "MODE FBWA"
+  ],
+  [
+   8.7,
+   "Arm: Accels inconsistent"
+  ],
+  [
+   8.7,
+   "Arm: AHRS: waiting for home"
+  ],
+  [
+   8.7,
+   "Arm: Fence requires position"
+  ],
+  [
+   9.1,
+   "GPS 1: probing for u-blox at 230400 baud"
+  ],
+  [
+   9.1,
+   "GPS 1: detected u-blox"
+  ],
+  [
+   10.3,
+   "EKF3 IMU0 initialised"
+  ],
+  [
+   10.3,
+   "EKF3 IMU1 initialised"
+  ],
+  [
+   12.2,
+   "EKF3 IMU0 tilt alignment complete"
+  ],
+  [
+   12.2,
+   "EKF3 IMU1 tilt alignment complete"
+  ],
+  [
+   12.3,
+   "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  ],
+  [
+   12.3,
+   "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  ],
+  [
+   15.7,
+   "Arm: Gyros inconsistent"
+  ],
+  [
+   20.5,
+   "EKF3 IMU0 origin set"
+  ],
+  [
+   20.5,
+   "EKF3 IMU1 origin set"
+  ],
+  [
+   20.5,
+   "EKF3 IMU0 is using GPS"
+  ],
+  [
+   20.5,
+   "EKF3 IMU1 is using GPS"
+  ],
+  [
+   20.5,
+   "AHRS: EKF3 active"
+  ],
+  [
+   20.5,
+   "Field Elevation Set: 584m"
+  ],
+  [
+   22.7,
+   "Arm: Gyros inconsistent"
+  ],
+  [
+   29.8,
+   "Max Alt and Circle fences auto-enabled"
+  ],
+  [
+   29.8,
+   "Throttle armed"
+  ],
+  [
+   31.7,
+   "Autoland direction= 0"
+  ],
+  [
+   40.8,
+   "MODE AUTO"
+  ],
+  [
+   40.8,
+   "Mission: 1 SetServo"
+  ],
+  [
+   40.8,
+   "Mission: 3 LoitAltitude"
+  ],
+  [
+   41.0,
+   "Mission: 2 ChangeSpeed"
+  ],
+  [
+   41.0,
+   "Set airspeed 13 m/s"
+  ],
+  [
+   67.1,
+   "Throttle failsafe on"
+  ],
+  [
+   67.1,
+   "RC Short Failsafe On"
+  ],
+  [
+   69.0,
+   "MODE RTL"
+  ],
+  [
+   69.0,
+   "RC Long Failsafe On: switched to RTL"
+  ]
+ ],
+ "log_dir": "sitl_rc_auto_yr9osdyx"
+}

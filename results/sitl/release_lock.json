@@ -1,0 +1,119 @@
+{
+ "passed": false,
+ "parameters_not_accepted": [],
+ "pwm_before": 1000,
+ "pwm_after_disarmed_command": 1900,
+ "name": "release_lock",
+ "crashed": false,
+ "drop": null,
+ "max_radius": 0.0,
+ "max_height": 0.0,
+ "min_airspeed": null,
+ "events": [
+  [
+   3.9,
+   "Flight plan received"
+  ],
+  [
+   4.1,
+   "MODE RTL"
+  ],
+  [
+   4.1,
+   "MODE FBWA"
+  ],
+  [
+   8.9,
+   "Arm: Accels inconsistent"
+  ],
+  [
+   8.9,
+   "Arm: AHRS: waiting for home"
+  ],
+  [
+   8.9,
+   "Arm: Fence requires position"
+  ],
+  [
+   9.1,
+   "GPS 1: probing for u-blox at 230400 baud"
+  ],
+  [
+   9.1,
+   "GPS 1: detected u-blox"
+  ],
+  [
+   10.3,
+   "EKF3 IMU0 initialised"
+  ],
+  [
+   10.3,
+   "EKF3 IMU1 initialised"
+  ],
+  [
+   12.2,
+   "EKF3 IMU0 tilt alignment complete"
+  ],
+  [
+   12.2,
+   "EKF3 IMU1 tilt alignment complete"
+  ],
+  [
+   12.3,
+   "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  ],
+  [
+   12.3,
+   "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  ],
+  [
+   15.9,
+   "Arm: Gyros inconsistent"
+  ],
+  [
+   20.5,
+   "EKF3 IMU0 origin set"
+  ],
+  [
+   20.5,
+   "EKF3 IMU1 origin set"
+  ],
+  [
+   20.5,
+   "EKF3 IMU0 is using GPS"
+  ],
+  [
+   20.5,
+   "EKF3 IMU1 is using GPS"
+  ],
+  [
+   20.5,
+   "AHRS: EKF3 active"
+  ],
+  [
+   20.5,
+   "Field Elevation Set: 584m"
+  ],
+  [
+   22.9,
+   "Arm: Gyros inconsistent"
+  ],
+  [
+   29.9,
+   "Max Alt and Circle fences auto-enabled"
+  ],
+  [
+   29.9,
+   "Throttle armed"
+  ],
+  [
+   36.0,
+   "Max Alt and Circle fences auto-disabled"
+  ],
+  [
+   36.0,
+   "Throttle disarmed"
+  ]
+ ],
+ "log_dir": "sitl_release_lock_6pfbnts1"
+}

@@ -1,0 +1,71 @@
+# Ornithopter-1 starting parameters. PREDICTED, NOT FLOWN. Load in Mission Planner and review every line.
+# Speeds (m/s)
+AIRSPEED_CRUISE,12
+AIRSPEED_MIN,10
+AIRSPEED_MAX,20
+AIRSPEED_STALL,8
+STALL_PREVENTION,1
+SCALING_SPEED,12
+# Attitude limits, gentle for first flights
+ROLL_LIMIT_DEG,40
+PTCH_LIM_MAX_DEG,20
+PTCH_LIM_MIN_DEG,-20
+KFF_RDDRMIX,0.3
+# Height and speed control
+TECS_CLMB_MAX,3
+TECS_SINK_MIN,1
+TECS_SINK_MAX,3
+TECS_SPDWEIGHT,1
+TRIM_THROTTLE,43
+THR_MAX,90
+# Navigation
+NAVL1_PERIOD,14
+WP_RADIUS,25
+WP_LOITER_RAD,45
+RTL_ALTITUDE,60
+# Modes: Manual / FBWA / Auto on channel 5; channel 7 RTL; channel 8 forces Manual
+FLTMODE_CH,5
+FLTMODE1,0
+FLTMODE2,0
+FLTMODE3,5
+FLTMODE4,5
+FLTMODE5,10
+FLTMODE6,10
+RC7_OPTION,4
+RC8_OPTION,51
+# Radio-loss failsafe: circle at once, return after 3 s more
+THR_FAILSAFE,1
+THR_FS_VALUE,950
+FS_SHORT_ACTN,0
+FS_LONG_ACTN,1
+FS_LONG_TIMEOUT,3
+# Battery failsafe: return at 25%, repeat at 12%. 4S Li-ion voltages
+BATT_CAPACITY,4050
+BATT_LOW_MAH,1012.5
+BATT_CRT_MAH,486
+BATT_LOW_VOLT,12.8
+BATT_CRT_VOLT,12
+BATT_LOW_TIMER,10
+BATT_ARM_VOLT,15.6
+BATT_FS_LOW_ACT,1
+BATT_FS_CRT_ACT,1
+# Geofence: height and radius, active when armed, returns home
+FENCE_TYPE,3
+FENCE_ACTION,1
+FENCE_RADIUS,400
+FENCE_ALT_MAX,105
+FENCE_MARGIN,5
+FENCE_AUTOENABLE,3
+# Airspeed sensor: not fitted for the first flights. When fitted set ARSPD_TYPE to 1 and log only; after calibration in flight set ARSPD_USE to 1
+ARSPD_TYPE,0
+ARSPD_USE,0
+# Arming: keep every check on
+ARMING_REQUIRE,1
+ARMING_SKIPCHK,0
+# Outputs: CONFIRM numbering against the board page before connecting anything. Release servo follows transmitter channel 6, which must be fixed at 1000 (locked)
+SERVO1_FUNCTION,70
+SERVO3_FUNCTION,4
+SERVO4_FUNCTION,4
+SERVO5_FUNCTION,19
+SERVO6_FUNCTION,1
+SERVO7_FUNCTION,21

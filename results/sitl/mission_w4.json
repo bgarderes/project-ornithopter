@@ -1,0 +1,347 @@
+{
+ "passed": true,
+ "wind": [
+  0,
+  5
+ ],
+ "name": "mission_w4",
+ "crashed": false,
+ "drop": {
+  "t": 379.49171189552845,
+  "north": 39.83904154319621,
+  "east": -135.9463961122651,
+  "height": 28.144326120517086,
+  "airspeed": 13.44769297083953,
+  "miss": 1.2819351916950399
+ },
+ "max_radius": 349.3201913365704,
+ "max_height": 62.0493230047417,
+ "min_airspeed": 10.687159881041302,
+ "events": [
+  [
+   3.8,
+   "Flight plan received"
+  ],
+  [
+   4.1,
+   "MODE RTL"
+  ],
+  [
+   4.1,
+   "MODE FBWA"
+  ],
+  [
+   8.8,
+   "Arm: Accels inconsistent"
+  ],
+  [
+   8.8,
+   "Arm: AHRS: waiting for home"
+  ],
+  [
+   8.8,
+   "Arm: Fence requires position"
+  ],
+  [
+   9.1,
+   "GPS 1: probing for u-blox at 230400 baud"
+  ],
+  [
+   9.1,
+   "GPS 1: detected u-blox"
+  ],
+  [
+   10.3,
+   "EKF3 IMU0 initialised"
+  ],
+  [
+   10.3,
+   "EKF3 IMU1 initialised"
+  ],
+  [
+   12.2,
+   "EKF3 IMU0 tilt alignment complete"
+  ],
+  [
+   12.2,
+   "EKF3 IMU1 tilt alignment complete"
+  ],
+  [
+   12.3,
+   "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  ],
+  [
+   12.3,
+   "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  ],
+  [
+   15.8,
+   "Arm: Gyros inconsistent"
+  ],
+  [
+   20.5,
+   "EKF3 IMU0 origin set"
+  ],
+  [
+   20.5,
+   "EKF3 IMU1 origin set"
+  ],
+  [
+   20.6,
+   "EKF3 IMU0 is using GPS"
+  ],
+  [
+   20.6,
+   "EKF3 IMU1 is using GPS"
+  ],
+  [
+   20.6,
+   "AHRS: EKF3 active"
+  ],
+  [
+   20.6,
+   "Field Elevation Set: 584m"
+  ],
+  [
+   22.8,
+   "Arm: Gyros inconsistent"
+  ],
+  [
+   29.9,
+   "Max Alt and Circle fences auto-enabled"
+  ],
+  [
+   29.9,
+   "Throttle armed"
+  ],
+  [
+   31.9,
+   "Autoland direction= 0"
+  ],
+  [
+   41.6,
+   "MODE AUTO"
+  ],
+  [
+   41.6,
+   "Mission: 1 SetServo"
+  ],
+  [
+   41.6,
+   "Mission: 3 LoitAltitude"
+  ],
+  [
+   41.7,
+   "Mission: 2 ChangeSpeed"
+  ],
+  [
+   41.7,
+   "Set airspeed 13 m/s"
+  ],
+  [
+   64.1,
+   "Loiter to alt complete"
+  ],
+  [
+   64.1,
+   "Mission: 4 ChangeSpeed"
+  ],
+  [
+   64.1,
+   "Set airspeed 15 m/s"
+  ],
+  [
+   64.1,
+   "Mission: 5 WP"
+  ],
+  [
+   73.4,
+   "Reached waypoint #5 dist 25m"
+  ],
+  [
+   73.4,
+   "Mission: 6 WP"
+  ],
+  [
+   98.9,
+   "Reached waypoint #6 dist 14m"
+  ],
+  [
+   98.9,
+   "Mission: 7 WP"
+  ],
+  [
+   106.9,
+   "Reached waypoint #7 dist 24m"
+  ],
+  [
+   106.9,
+   "Mission: 8 WP"
+  ],
+  [
+   135.3,
+   "Reached waypoint #8 dist 11m"
+  ],
+  [
+   135.3,
+   "Mission: 9 WP"
+  ],
+  [
+   145.4,
+   "Reached waypoint #9 dist 26m"
+  ],
+  [
+   145.4,
+   "Mission: 10 WP"
+  ],
+  [
+   170.5,
+   "Reached waypoint #10 dist 13m"
+  ],
+  [
+   170.5,
+   "Mission: 11 WP"
+  ],
+  [
+   178.0,
+   "Reached waypoint #11 dist 24m"
+  ],
+  [
+   178.0,
+   "Mission: 12 WP"
+  ],
+  [
+   206.9,
+   "Reached waypoint #12 dist 11m"
+  ],
+  [
+   206.9,
+   "Mission: 13 WP"
+  ],
+  [
+   217.2,
+   "Reached waypoint #13 dist 26m"
+  ],
+  [
+   217.2,
+   "Mission: 14 WP"
+  ],
+  [
+   241.1,
+   "Reached waypoint #14 dist 13m"
+  ],
+  [
+   241.1,
+   "Mission: 15 WP"
+  ],
+  [
+   249.3,
+   "Reached waypoint #15 dist 26m"
+  ],
+  [
+   249.3,
+   "Mission: 16 WP"
+  ],
+  [
+   279.2,
+   "Reached waypoint #16 dist 11m"
+  ],
+  [
+   279.2,
+   "Mission: 17 WP"
+  ],
+  [
+   288.8,
+   "Reached waypoint #17 dist 26m"
+  ],
+  [
+   288.8,
+   "Mission: 18 WP"
+  ],
+  [
+   313.6,
+   "Reached waypoint #18 dist 14m"
+  ],
+  [
+   313.6,
+   "Mission: 19 WP"
+  ],
+  [
+   321.1,
+   "Reached waypoint #19 dist 25m"
+  ],
+  [
+   321.1,
+   "Mission: 20 WP"
+  ],
+  [
+   351.5,
+   "Reached waypoint #20 dist 26m"
+  ],
+  [
+   351.5,
+   "Mission: 21 ChangeSpeed"
+  ],
+  [
+   351.5,
+   "Set airspeed 13 m/s"
+  ],
+  [
+   351.5,
+   "Mission: 22 LoitAltitude"
+  ],
+  [
+   367.5,
+   "Loiter to alt complete"
+  ],
+  [
+   367.5,
+   "Mission: 23 WP"
+  ],
+  [
+   370.9,
+   "Reached waypoint #23 dist 9m"
+  ],
+  [
+   370.9,
+   "Mission: 24 WP"
+  ],
+  [
+   379.5,
+   "Reached waypoint #24 dist 1m"
+  ],
+  [
+   379.5,
+   "Mission: 25 SetServo"
+  ],
+  [
+   379.5,
+   "Mission: 26 WP"
+  ],
+  [
+   387.8,
+   "MODE RTL"
+  ],
+  [
+   387.8,
+   "Reached waypoint #26 dist 14m"
+  ],
+  [
+   387.8,
+   "Mission: 27 ChangeSpeed"
+  ],
+  [
+   387.8,
+   "Set airspeed 12 m/s"
+  ],
+  [
+   387.8,
+   "Mission: 29 RTL"
+  ]
+ ],
+ "log_dir": "sitl_mission_w4_gdu0yzpb",
+ "coverage": 1.0,
+ "lane_error_p95": 3.770435392282003,
+ "energy_mah": 422.66705416445825,
+ "flight_min": 6.585555555549567
+}

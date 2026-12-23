@@ -1,0 +1,154 @@
+{
+ "passed": true,
+ "override_switch_s": 0.30999999999971806,
+ "mode_switch_s": 0.33999999999969077,
+ "name": "override",
+ "crashed": false,
+ "drop": null,
+ "max_radius": 166.80621762275962,
+ "max_height": 62.34240030652128,
+ "min_airspeed": 11.399795109990045,
+ "events": [
+  [
+   3.9,
+   "Flight plan received"
+  ],
+  [
+   4.1,
+   "MODE RTL"
+  ],
+  [
+   4.3,
+   "MODE FBWA"
+  ],
+  [
+   8.9,
+   "Arm: Accels inconsistent"
+  ],
+  [
+   8.9,
+   "Arm: AHRS: waiting for home"
+  ],
+  [
+   8.9,
+   "Arm: Fence requires position"
+  ],
+  [
+   9.1,
+   "GPS 1: probing for u-blox at 230400 baud"
+  ],
+  [
+   9.2,
+   "GPS 1: detected u-blox"
+  ],
+  [
+   10.3,
+   "EKF3 IMU0 initialised"
+  ],
+  [
+   10.3,
+   "EKF3 IMU1 initialised"
+  ],
+  [
+   12.2,
+   "EKF3 IMU0 tilt alignment complete"
+  ],
+  [
+   12.2,
+   "EKF3 IMU1 tilt alignment complete"
+  ],
+  [
+   12.3,
+   "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  ],
+  [
+   12.3,
+   "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  ],
+  [
+   15.9,
+   "Arm: Gyros inconsistent"
+  ],
+  [
+   20.5,
+   "EKF3 IMU0 origin set"
+  ],
+  [
+   20.5,
+   "EKF3 IMU1 origin set"
+  ],
+  [
+   20.5,
+   "EKF3 IMU0 is using GPS"
+  ],
+  [
+   20.5,
+   "EKF3 IMU1 is using GPS"
+  ],
+  [
+   20.5,
+   "AHRS: EKF3 active"
+  ],
+  [
+   20.5,
+   "Field Elevation Set: 584m"
+  ],
+  [
+   22.9,
+   "Arm: Gyros inconsistent"
+  ],
+  [
+   29.9,
+   "Max Alt and Circle fences auto-enabled"
+  ],
+  [
+   29.9,
+   "Throttle armed"
+  ],
+  [
+   31.7,
+   "Autoland direction= 0"
+  ],
+  [
+   40.7,
+   "MODE AUTO"
+  ],
+  [
+   40.7,
+   "Mission: 1 SetServo"
+  ],
+  [
+   40.7,
+   "Mission: 3 LoitAltitude"
+  ],
+  [
+   40.8,
+   "Mission: 2 ChangeSpeed"
+  ],
+  [
+   40.8,
+   "Set airspeed 13 m/s"
+  ],
+  [
+   61.2,
+   "MODE MANUAL"
+  ],
+  [
+   61.7,
+   "MODE FBWA"
+  ],
+  [
+   65.7,
+   "MODE AUTO"
+  ],
+  [
+   65.7,
+   "Mission: 3 LoitAltitude"
+  ],
+  [
+   71.2,
+   "MODE MANUAL"
+  ]
+ ],
+ "log_dir": "sitl_override_nzcirufq"
+}

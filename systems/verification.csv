@@ -1,0 +1,23 @@
+req,phase,procedure,evidence,status
+R1,Flight,"Autonomous grid; stitch; measure coverage and GSD against ground markers",results/summary.json:survey,Predicted
+R2,Flight,Four drops on a marked target; tape-measure miss distance,results/summary.json:drop,Predicted
+R3,Flight,Loiter at best-endurance speed to 20% battery,results/summary.json:monte_carlo,Predicted
+R4,Flight,Combined mission after R1 and R2 pass separately,results/sitl/mission.json:drop,Predicted
+R5,Ground,Failsafe checklist; every case demonstrated before each flight day,,Open
+R6,Ground,Sandbag wing test to 4 g on the flight wing; 6 g on a spare section,results/summary.json:structure,Predicted
+R7,Ground,Measure CG in every loading state,results/summary.json:balance,Predicted
+R8,Inspection,Receipts against BOM,docs/parts_list.csv,Predicted
+R3.1,Ground,Weigh complete aircraft,results/summary.json:mass,Predicted
+R3.2,Ground,Thrust stand then logged flight power,results/summary.json:loiter,Predicted
+R3.3,Flight,Stall series at safe height,results/summary.json:stall,Predicted
+R1.1,Ground,Time 100 frames,results/summary.json:survey,Open
+R1.2,Ground,Moving-target image test,results/summary.json:survey,Open
+R2.1,Ground,High-speed phone video of 20 releases,,Open
+R2.2,Ground,CG with and without payload,results/summary.json:balance,Predicted
+R5.1,Ground,Switch from each mode ten times,results/sitl/override.json:override_switch_s,Predicted
+R5.2,Ground,Turn off transmitter with prop removed,results/sitl/rc_auto.json:seconds_to_rtl,Predicted
+R5.3,Ground,Simulated voltage threshold in SITL and on bench,results/sitl/battery.json:seconds_to_rtl,Predicted
+R5.4,Ground,SITL breach then flight at reduced fence,results/sitl/fence_radius.json:radius_at_rtl,Predicted
+R5.5,Ground,Physical pin fitted: command release 20 times. Software does not inhibit release (SITL),,Open
+R6.1,Ground,Spar coupon bend test,results/summary.json:structure,Predicted
+R6.2,Ground,G5b wing twist test,results/loads.json:required_GJ,Open

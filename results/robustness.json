@@ -1,0 +1,130 @@
+[
+ {
+  "wind_ne": [
+   0,
+   0
+  ],
+  "turbulence": 0.3,
+  "success": true,
+  "time_min": 5.952499999997003,
+  "energy_wh": 5.170042839520518,
+  "coverage": 1.0,
+  "crosstrack_rms_m": 0.03756840954037682,
+  "crosstrack_p95_m": 0.09704842962572684,
+  "crosstrack_max_m": 0.13920500878511177,
+  "drop_miss_m": 0.4254369421586805,
+  "min_airspeed": 11.078848930046624
+ },
+ {
+  "wind_ne": [
+   3,
+   0
+  ],
+  "turbulence": 0.8,
+  "success": true,
+  "time_min": 6.461166666663207,
+  "energy_wh": 5.829430891303416,
+  "coverage": 1.0,
+  "crosstrack_rms_m": 0.10625350530817787,
+  "crosstrack_p95_m": 0.2107098595200796,
+  "crosstrack_max_m": 0.3428752896069227,
+  "drop_miss_m": 0.7441822422775347,
+  "min_airspeed": 10.0
+ },
+ {
+  "wind_ne": [
+   -3,
+   0
+  ],
+  "turbulence": 0.8,
+  "success": true,
+  "time_min": 6.386166666663275,
+  "energy_wh": 5.837789143737857,
+  "coverage": 1.0,
+  "crosstrack_rms_m": 0.14966164091441975,
+  "crosstrack_p95_m": 0.20056209781071738,
+  "crosstrack_max_m": 1.1379589227121476,
+  "drop_miss_m": 1.0334082694684599,
+  "min_airspeed": 10.176775949169981
+ },
+ {
+  "wind_ne": [
+   0,
+   4
+  ],
+  "turbulence": 0.8,
+  "success": true,
+  "time_min": 6.162166666663479,
+  "energy_wh": 5.379285919353845,
+  "coverage": 1.0,
+  "crosstrack_rms_m": 0.20780035001334005,
+  "crosstrack_p95_m": 0.4294461335227981,
+  "crosstrack_max_m": 0.5375054825343568,
+  "drop_miss_m": 6.400295357095253,
+  "min_airspeed": 10.02696743778531
+ },
+ {
+  "wind_ne": [
+   0,
+   -4
+  ],
+  "turbulence": 0.8,
+  "success": true,
+  "time_min": 6.805999999996227,
+  "energy_wh": 5.910259305019683,
+  "coverage": 1.0,
+  "crosstrack_rms_m": 0.28283744708844916,
+  "crosstrack_p95_m": 0.4990308018152833,
+  "crosstrack_max_m": 1.4547369178633638,
+  "drop_miss_m": 7.030875464900384,
+  "min_airspeed": 10.052990313849774
+ },
+ {
+  "wind_ne": [
+   4,
+   3
+  ],
+  "turbulence": 1.2,
+  "success": true,
+  "time_min": 6.800999999996232,
+  "energy_wh": 5.759390408069584,
+  "coverage": 1.0,
+  "crosstrack_rms_m": 0.30640577752672354,
+  "crosstrack_p95_m": 0.6479763716276732,
+  "crosstrack_max_m": 1.4904975392874271,
+  "drop_miss_m": 5.1199357021295615,
+  "min_airspeed": 8.489470908433242
+ },
+ {
+  "wind_ne": [
+   -4,
+   3
+  ],
+  "turbulence": 1.2,
+  "success": true,
+  "time_min": 7.451833333328973,
+  "energy_wh": 6.460846623896133,
+  "coverage": 1.0,
+  "crosstrack_rms_m": 0.2901892314203042,
+  "crosstrack_p95_m": 0.6152244935142384,
+  "crosstrack_max_m": 1.143471952538306,
+  "drop_miss_m": 2.8620196588731255,
+  "min_airspeed": 9.859719303779341
+ },
+ {
+  "wind_ne": [
+   5,
+   -4
+  ],
+  "turbulence": 1.5,
+  "success": true,
+  "time_min": 8.090666666661726,
+  "energy_wh": 7.294381437346563,
+  "coverage": 1.0,
+  "crosstrack_rms_m": 0.5987048077470156,
+  "crosstrack_p95_m": 1.102685715538797,
+  "crosstrack_max_m": 5.304107547206058,
+  "drop_miss_m": 9.225358116452417,
+  "min_airspeed": 8.94427190999916
+ }
+]

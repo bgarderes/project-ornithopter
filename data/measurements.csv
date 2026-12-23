@@ -1,0 +1,18 @@
+name,measured,how,change_in_aircraft_yaml
+coupon_g,,Weigh one printed wing_centre_segment,mass.wing_areal
+motor_g,,Scale; motor with its bolts,components.motor.m and mass.items.motor_prop_esc
+propeller_hub_g,,Scale; blades with adapter and holder,components.propeller.m and mass.items.motor_prop_esc
+esc_g,,Scale,components.esc.m and mass.items.motor_prop_esc
+battery_g,,Scale,components.battery.m and battery.mass
+camera_g,,Scale; with memory card,components.camera.m and mass.items.camera
+wing_kg,,Scale; finished wing with servos,mass.wing_areal
+takeoff_kg,,G1: complete aircraft with payload,the item that differs most
+cg_mm,,G2: distance behind the nose with payload,move the battery
+charge_mah,,Charger display: first full charge from 3.0 V per cell,battery.capacity_ah and battery.energy_wh
+static_thrust_N,,G6: full throttle on the thrust stand,propulsion.ct
+static_current_A,,G6: full throttle; stop within 10 s,propulsion.cp and motor
+power_at_1p2N_W,,G6: battery power at 1.2 N,propulsion.cp and motor
+power_at_1p6N_W,,G6: battery power at 1.6 N,propulsion.cp and motor
+power_at_6N_W,,G6: battery power at 6 N,propulsion.cp and motor
+wing_twist_stiffness_Nm2,,G5b: wing twist test,do not fly below the limit; tape or glue the joints better
+camera_hfov_deg,,G14: photo of a wall with a tape measure,mission.survey.px_across

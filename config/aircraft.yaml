@@ -1,0 +1,108 @@
+# SINGLE SOURCE OF TRUTH. Units SI unless the name says otherwise.
+# status: A = assumption, D = supplier/datasheet value, M = measured on our hardware.
+# Default is A. Components and propeller curves are D. Change to M as bench data arrives, then re-run analysis/run_all.py.
+status: A
+name: Ornithopter-1
+environment: {rho: 1.19, g: 9.81, nu: 1.5e-5}
+
+geometry:                 # x is measured aft from the nose
+  wing:  {span: 2.00, chord: 0.20, x_le: 0.195, airfoil: sd7037, incidence_deg: 3.0,
+          flat_span: 0.60, dihedral_deg: 8.0, z: 0.05, aileron_chord_frac: 0.25}
+  htail: {span: 0.47, chord: 0.12, x_le: 1.05, airfoil: naca0008, incidence_deg: 1.5}
+  vtail: {height: 0.25, chord: 0.15, x_le: 1.03, airfoil: naca0008}
+  fuselage: {length: 0.60, width: 0.085, height: 0.095}
+  boom: {od: 0.012, x_end: 1.12}
+
+mass:                     # kg, x in m. battery x is solved to hit the target static margin
+  wing_areal: 1.02        # kg per m2 of wing, printed skin + ribs + ailerons
+  spar_density: 1550      # kg/m3
+  items:
+    motor_prop_esc: {m: 0.158, x: -0.003}   # first six lines are sums of `components` below (checked by the tests)
+    avionics:       {m: 0.080, x: 0.302}
+    wiring:         {m: 0.070, x: 0.24}     # A: XT60 leads, servo extensions, USB extender board
+    servos_wing:    {m: 0.030, x: 0.281}    # two servos plus leads
+    servos_tail:    {m: 0.024, x: 0.462}
+    camera:         {m: 0.076, x: 0.347}
+    fuselage:       {m: 0.192, x: 0.30}
+    boom_tail:      {m: 0.109, x: 0.99}
+    release_mech:   {m: 0.030, x: 0.265}
+  payload: 0.100          # placed on the CG
+  battery_x_range: [0.08, 0.30]
+  target_static_margin: 0.125
+  limit_total: 2.00
+  target_total: 1.80
+
+# rated 64.8 Wh / 4.5 Ah at 4.2 V per cell. The charger's Li-ion mode stops at 4.1 V, so 90% is assumed available (A): measure it on the first charge
+battery: {mass: 0.291, energy_wh: 58.3, voltage: 14.4, usable_fraction: 0.80, max_current: 30, capacity_ah: 4.05}   # pack rated 70 A; 30 A is the MOTOR limit
+
+propulsion:               # D: Aero-Naut CAM 10x6 folding, UIUC wind tunnel, 42 mm yoke, about 4000 rpm (data/uiuc_ancf_props.csv)
+  prop_diameter: 0.254    # 10 in. 11x6 has the same efficiency but draws 37 A at full throttle, above the motor limit
+  ct: [0.1123, -0.0605, -0.1385]   # CT = a + bJ + cJ^2
+  cp: [0.0396,  0.0502, -0.1264]
+  motor: {kv: 880, r_ohm: 0.117, i0: 0.55}   # kv, r: maker. i0: A (V3 version is 0.5)
+  esc_efficiency: 0.95
+  avionics_power: 5.0     # W
+
+aero:
+  drag_multiplier: 1.25   # printed roughness, gaps, interference
+  extra_cda: 0.0012       # m2: camera, antennas, latches, servo horns
+  cl_max: 1.20
+
+structure:
+  spar_od: 0.012
+  spar_id: 0.010
+  spar_strength: 600.0e+6  # Pa, conservative pultruded/roll-wrapped bending; confirm by test
+  spar_modulus: 110.0e+9
+  limit_load_factor: 4.0
+  ultimate_factor: 1.5
+  joiner_od: 0.0098       # aluminium 6061-T6 tube, bent to the dihedral angle, inside the spar
+  joiner_id: 0.0060
+  joiner_length: 0.120
+  joiner_strength: 240.0e+6   # yield, unbent; bending the tube may reduce this
+  max_tip_deflection_frac: 0.12   # of semispan at limit load
+
+mission:
+  survey: {field: [200, 200], altitude: 60, speed: 15, side_overlap: 0.70, front_overlap: 0.75,
+           hfov_deg: 77, vfov_deg: 60, px_across: 2045, camera_interval: 1.0, turn_radius: 40}
+           # only the central 77 x 60 deg of a fisheye 122.9 x 94.5 deg, 3264 x 2448 px image is used: px_across = 3264 * 77 / 122.9
+  drop: {altitude: 30, speed: 13, cda: 0.0060}
+  loiter_stall_margin: 1.35
+
+uncertainty:              # 1-sigma, relative
+  mass: 0.05
+  drag: 0.12
+  propulsive: 0.08
+  battery_energy: 0.05
+  avionics_power: 0.20
+
+requirements: {endurance_min: 45, endurance_goal_min: 60, gsd_cm: 5, drop_radius: 10, cost: 700, stall_max: 9.0}
+
+cost:                     # USD, listed prices on 2026-12-22 where a listing was found. Tax and shipping are NOT included
+  radio_tx_rx: 92
+  flight_controller: 84
+  gps_compass: 26
+  motor_esc_props: 90
+  servos: 51              # six: five fitted, one spare
+  battery: 67
+  charger: 60
+  camera_used: 60
+  carbon_tubes: 50
+  filament: 50
+  hardware_payload: 30
+  faa_registration: 5
+
+deferred_cost: {airspeed_sensor: 50, remote_id: 43}   # airspeed: not needed for the first flights. remote_id: not bought, so fly ONLY inside an FAA-recognized identification area
+
+components:               # size = [along x, along y, along z] in mm AS INSTALLED. m in kg, x in mm. s: D = published, A = not published, allowance
+  motor:             {part: SunnySky X2216-880 long shaft, size: [34, 27.5, 27.5], m: 0.072, x: -21, group: motor_prop_esc, s: D}
+  propeller:         {part: Aero-Naut CAM 10x6 blades with 38 mm hub and 3.17-8 mm adapter, size: [30, 38, 38], m: 0.045, x: -48, group: motor_prop_esc, s: A}
+  esc:               {part: Hobbywing Skywalker 40A V2, size: [60, 25, 8], m: 0.036, x: 78, group: motor_prop_esc, s: D}
+  flight_controller: {part: SpeedyBee F405 WING APP or MINI, size: [52, 32, 19], m: 0.035, x: 207, group: avionics, s: D}
+  usb_extender:      {part: USB and wireless board of the flight controller, size: [26, 16, 8], m: 0.004, x: 207, group: wiring, s: A}
+  receiver:          {part: RadioMaster RP3 V2, size: [13, 22, 4], m: 0.0046, x: 384, group: avionics, s: D}
+  remote_id:         {part: Holy Stone HSRID02 or HSRID03 (not bought; space and mass kept in reserve), size: [14, 42.4, 30.2], m: 0.016, x: 384, group: avionics, s: D}
+  gps:               {part: Sequre M10-25Q with QMC5883L, size: [25, 25, 8], m: 0.0122, x: 412, group: avionics, s: D}
+  airspeed_board:    {part: Matek ASPD-4525, size: [26, 18, 8], m: 0.012, x: 330, group: avionics, s: A}
+  camera:            {part: GoPro HERO4 Session, size: [38, 38, 36.4], m: 0.074, x: 347, group: camera, s: D}
+  battery:           {part: Auline 21700 S70 4S1P 4500 mAh, size: [75, 42, 42], m: 0.291, group: battery, s: D}
+  servo:             {part: EMAX ES08MA II, size: [23, 11.5, 24], m: 0.012, tab_length: 32, s: D}

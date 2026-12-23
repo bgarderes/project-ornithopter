@@ -1,0 +1,158 @@
+[
+ {
+  "wind_ne": [
+   4,
+   0
+  ],
+  "wind": 4.0,
+  "turbulence": 0.8,
+  "seed": 100,
+  "success": true,
+  "min_airspeed": 8.880984765432261,
+  "seconds_below_stall": 0.0,
+  "drop_miss_m": 1.5038434650249581
+ },
+ {
+  "wind_ne": [
+   4,
+   0
+  ],
+  "wind": 4.0,
+  "turbulence": 0.8,
+  "seed": 101,
+  "success": true,
+  "min_airspeed": 9.0,
+  "seconds_below_stall": 0.0,
+  "drop_miss_m": 1.260123400694878
+ },
+ {
+  "wind_ne": [
+   4,
+   0
+  ],
+  "wind": 4.0,
+  "turbulence": 0.8,
+  "seed": 102,
+  "success": true,
+  "min_airspeed": 8.870443597524682,
+  "seconds_below_stall": 0.0,
+  "drop_miss_m": 1.0132662445589173
+ },
+ {
+  "wind_ne": [
+   4,
+   0
+  ],
+  "wind": 4.0,
+  "turbulence": 0.8,
+  "seed": 103,
+  "success": true,
+  "min_airspeed": 8.990396270384021,
+  "seconds_below_stall": 0.0,
+  "drop_miss_m": 0.30527280394697964
+ },
+ {
+  "wind_ne": [
+   0,
+   4
+  ],
+  "wind": 4.0,
+  "turbulence": 0.8,
+  "seed": 100,
+  "success": true,
+  "min_airspeed": 10.503938836348667,
+  "seconds_below_stall": 0.0,
+  "drop_miss_m": 5.937782724068003
+ },
+ {
+  "wind_ne": [
+   0,
+   4
+  ],
+  "wind": 4.0,
+  "turbulence": 0.8,
+  "seed": 101,
+  "success": true,
+  "min_airspeed": 10.77042182717041,
+  "seconds_below_stall": 0.0,
+  "drop_miss_m": 5.526780064646045
+ },
+ {
+  "wind_ne": [
+   0,
+   4
+  ],
+  "wind": 4.0,
+  "turbulence": 0.8,
+  "seed": 102,
+  "success": true,
+  "min_airspeed": 10.62019152334438,
+  "seconds_below_stall": 0.0,
+  "drop_miss_m": 6.1070552765215
+ },
+ {
+  "wind_ne": [
+   0,
+   4
+  ],
+  "wind": 4.0,
+  "turbulence": 0.8,
+  "seed": 103,
+  "success": true,
+  "min_airspeed": 10.176640967432695,
+  "seconds_below_stall": 0.0,
+  "drop_miss_m": 5.505389996613807
+ },
+ {
+  "wind_ne": [
+   4,
+   3
+  ],
+  "wind": 5.0,
+  "turbulence": 1.2,
+  "seed": 100,
+  "success": true,
+  "min_airspeed": 9.281005537922354,
+  "seconds_below_stall": 0.0,
+  "drop_miss_m": 5.957108317877801
+ },
+ {
+  "wind_ne": [
+   4,
+   3
+  ],
+  "wind": 5.0,
+  "turbulence": 1.2,
+  "seed": 101,
+  "success": true,
+  "min_airspeed": 9.486832980505138,
+  "seconds_below_stall": 0.0,
+  "drop_miss_m": 4.397122106935081
+ },
+ {
+  "wind_ne": [
+   4,
+   3
+  ],
+  "wind": 5.0,
+  "turbulence": 1.2,
+  "seed": 102,
+  "success": true,
+  "min_airspeed": 9.299686858741786,
+  "seconds_below_stall": 0.0,
+  "drop_miss_m": 3.312786670650447
+ },
+ {
+  "wind_ne": [
+   4,
+   3
+  ],
+  "wind": 5.0,
+  "turbulence": 1.2,
+  "seed": 103,
+  "success": true,
+  "min_airspeed": 9.373918378549966,
+  "seconds_below_stall": 0.0,
+  "drop_miss_m": 3.9444651226066227
+ }
+]

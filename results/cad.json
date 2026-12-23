@@ -1,0 +1,509 @@
+{
+ "parts": {
+  "fuselage_front": {
+   "qty": 1,
+   "size_mm": [
+    187.0,
+    84.9,
+    94.9
+   ],
+   "solids": 1,
+   "valid": true,
+   "mass_g": 46.9,
+   "total_g": 46.9,
+   "fits_bed": true
+  },
+  "fuselage_mid": {
+   "qty": 1,
+   "size_mm": [
+    227.0,
+    85.0,
+    100.6
+   ],
+   "solids": 1,
+   "valid": true,
+   "mass_g": 67.3,
+   "total_g": 67.3,
+   "fits_bed": true
+  },
+  "fuselage_rear": {
+   "qty": 1,
+   "size_mm": [
+    204.0,
+    83.3,
+    93.1
+   ],
+   "solids": 1,
+   "valid": true,
+   "mass_g": 43.4,
+   "total_g": 43.4,
+   "fits_bed": true
+  },
+  "wing_centre_bolted": {
+   "qty": 1,
+   "size_mm": [
+    200.0,
+    200.0,
+    19.1
+   ],
+   "solids": 1,
+   "valid": true,
+   "mass_g": 41.3,
+   "total_g": 41.3,
+   "fits_bed": true
+  },
+  "wing_centre_segment": {
+   "qty": 2,
+   "size_mm": [
+    200.0,
+    200.0,
+    19.1
+   ],
+   "solids": 1,
+   "valid": true,
+   "mass_g": 39.6,
+   "total_g": 79.3,
+   "fits_bed": true
+  },
+  "wing_outer_servo": {
+   "qty": 2,
+   "size_mm": [
+    150.5,
+    175.0,
+    19.1
+   ],
+   "solids": 1,
+   "valid": true,
+   "mass_g": 28.8,
+   "total_g": 57.7,
+   "fits_bed": true
+  },
+  "wing_outer_main": {
+   "qty": 4,
+   "size_mm": [
+    150.5,
+    175.0,
+    19.1
+   ],
+   "solids": 1,
+   "valid": true,
+   "mass_g": 28.5,
+   "total_g": 114.1,
+   "fits_bed": true
+  },
+  "aileron_segment": {
+   "qty": 8,
+   "size_mm": [
+    49.0,
+    174.0,
+    8.8
+   ],
+   "solids": 1,
+   "valid": true,
+   "mass_g": 5.9,
+   "total_g": 47.5,
+   "fits_bed": true
+  },
+  "wing_outer_root_right": {
+   "qty": 1,
+   "size_mm": [
+    150.5,
+    176.4,
+    19.1
+   ],
+   "solids": 1,
+   "valid": true,
+   "mass_g": 28.5,
+   "total_g": 28.5,
+   "fits_bed": true
+  },
+  "wing_outer_root_left": {
+   "qty": 1,
+   "size_mm": [
+    150.5,
+    176.4,
+    19.1
+   ],
+   "solids": 1,
+   "valid": true,
+   "mass_g": 28.5,
+   "total_g": 28.5,
+   "fits_bed": true
+  },
+  "tail_mount": {
+   "qty": 1,
+   "size_mm": [
+    60.2,
+    32.0,
+    17.8
+   ],
+   "solids": 1,
+   "valid": true,
+   "mass_g": 10.1,
+   "total_g": 10.1,
+   "fits_bed": true
+  },
+  "fin_bracket": {
+   "qty": 1,
+   "size_mm": [
+    60.0,
+    32.0,
+    10.0
+   ],
+   "solids": 1,
+   "valid": true,
+   "mass_g": 4.5,
+   "total_g": 4.5,
+   "fits_bed": true
+  },
+  "motor_mount": {
+   "qty": 1,
+   "size_mm": [
+    4.0,
+    29.6,
+    33.0
+   ],
+   "solids": 1,
+   "valid": true,
+   "mass_g": 4.0,
+   "total_g": 4.0,
+   "fits_bed": true
+  },
+  "payload_release": {
+   "qty": 1,
+   "size_mm": [
+    50.0,
+    24.0,
+    16.3
+   ],
+   "solids": 1,
+   "valid": true,
+   "mass_g": 6.4,
+   "total_g": 6.4,
+   "fits_bed": true
+  },
+  "horn": {
+   "qty": 4,
+   "size_mm": [
+    26.0,
+    10.0,
+    16.0
+   ],
+   "solids": 1,
+   "valid": true,
+   "mass_g": 0.7,
+   "total_g": 3.0,
+   "fits_bed": true
+  },
+  "horn_backplate": {
+   "qty": 2,
+   "size_mm": [
+    22.0,
+    10.0,
+    1.0
+   ],
+   "solids": 1,
+   "valid": true,
+   "mass_g": 0.3,
+   "total_g": 0.6,
+   "fits_bed": true
+  },
+  "rod_guide_front": {
+   "qty": 1,
+   "size_mm": [
+    3.0,
+    72.5,
+    33.0
+   ],
+   "solids": 1,
+   "valid": true,
+   "mass_g": 0.8,
+   "total_g": 0.8,
+   "fits_bed": true
+  },
+  "rod_guide_rear": {
+   "qty": 1,
+   "size_mm": [
+    3.0,
+    53.8,
+    40.7
+   ],
+   "solids": 1,
+   "valid": true,
+   "mass_g": 0.8,
+   "total_g": 0.8,
+   "fits_bed": true
+  },
+  "aileron_servo_cover": {
+   "qty": 2,
+   "size_mm": [
+    46.0,
+    38.0,
+    0.8
+   ],
+   "solids": 1,
+   "valid": true,
+   "mass_g": 0.8,
+   "total_g": 1.6,
+   "fits_bed": true
+  },
+  "belly_skid_front": {
+   "qty": 2,
+   "size_mm": [
+    86.0,
+    5.0,
+    5.0
+   ],
+   "solids": 1,
+   "valid": true,
+   "mass_g": 1.3,
+   "total_g": 2.5,
+   "fits_bed": true
+  },
+  "belly_skid_mid": {
+   "qty": 2,
+   "size_mm": [
+    60.0,
+    5.0,
+    5.0
+   ],
+   "solids": 1,
+   "valid": true,
+   "mass_g": 0.9,
+   "total_g": 1.7,
+   "fits_bed": true
+  },
+  "belly_skid_rear": {
+   "qty": 2,
+   "size_mm": [
+    18.0,
+    5.0,
+    5.0
+   ],
+   "solids": 1,
+   "valid": true,
+   "mass_g": 0.2,
+   "total_g": 0.4,
+   "fits_bed": true
+  },
+  "tailplane_foam_sheet": {
+   "qty": 1,
+   "size_mm": [
+    120.0,
+    470.0,
+    6.0
+   ],
+   "solids": 2,
+   "valid": true,
+   "mass_g": 25.2,
+   "total_g": 25.2,
+   "fits_bed": true
+  },
+  "fin_foam_sheet": {
+   "qty": 1,
+   "size_mm": [
+    150.0,
+    250.0,
+    6.0
+   ],
+   "solids": 2,
+   "valid": true,
+   "mass_g": 16.3,
+   "total_g": 16.3,
+   "fits_bed": true
+  },
+  "battery_hatch": {
+   "qty": 1,
+   "size_mm": [
+    99.0,
+    77.0,
+    6.9
+   ],
+   "solids": 1,
+   "valid": true,
+   "mass_g": 5.1,
+   "total_g": 5.1,
+   "fits_bed": true
+  },
+  "avionics_cover": {
+   "qty": 1,
+   "size_mm": [
+    73.0,
+    82.0,
+    1.0
+   ],
+   "solids": 1,
+   "valid": true,
+   "mass_g": 3.7,
+   "total_g": 3.7,
+   "fits_bed": true
+  },
+  "camera_cover": {
+   "qty": 1,
+   "size_mm": [
+    52.5,
+    82.0,
+    1.0
+   ],
+   "solids": 1,
+   "valid": true,
+   "mass_g": 1.9,
+   "total_g": 1.9,
+   "fits_bed": true
+  }
+ },
+ "fit": {
+  "battery_first_flight": {
+   "inside": 1.0,
+   "hits_structure_mm3": 0,
+   "clash_mm3": {}
+  },
+  "battery_single": {
+   "inside": 1.0,
+   "hits_structure_mm3": 0,
+   "clash_mm3": {}
+  },
+  "battery_double": {
+   "inside": 1.0,
+   "hits_structure_mm3": 0,
+   "clash_mm3": {}
+  },
+  "payload": {
+   "inside": 1.0,
+   "hits_structure_mm3": 0,
+   "clash_mm3": {}
+  },
+  "release": {
+   "inside": 1.0,
+   "hits_structure_mm3": 0,
+   "clash_mm3": {}
+  },
+  "release_servo": {
+   "inside": 1.0,
+   "hits_structure_mm3": 0,
+   "clash_mm3": {}
+  },
+  "flight_controller": {
+   "inside": 1.0,
+   "hits_structure_mm3": 0,
+   "clash_mm3": {}
+  },
+  "usb_extender": {
+   "inside": 1.0,
+   "hits_structure_mm3": 0,
+   "clash_mm3": {}
+  },
+  "esc": {
+   "inside": 1.0,
+   "hits_structure_mm3": 0,
+   "clash_mm3": {}
+  },
+  "camera": {
+   "inside": 1.0,
+   "hits_structure_mm3": 0,
+   "clash_mm3": {}
+  },
+  "remote_id": {
+   "inside": 1.0,
+   "hits_structure_mm3": 0,
+   "clash_mm3": {}
+  },
+  "receiver": {
+   "inside": 1.0,
+   "hits_structure_mm3": 0,
+   "clash_mm3": {}
+  },
+  "airspeed_board": {
+   "inside": 1.0,
+   "hits_structure_mm3": 0,
+   "clash_mm3": {}
+  }
+ },
+ "checks": {
+  "interference_mm3": {
+   "wing": 0,
+   "sections_1_2": 0,
+   "sections_2_3": 0,
+   "wing_hatch": 0,
+   "battery_hatch": 0,
+   "avionics_cover": 0,
+   "camera_cover": 0
+  },
+  "skid_mm3": {
+   "front": 0,
+   "mid": 0,
+   "rear": 0
+  },
+  "lens_height_above_skids_mm": 6.5,
+  "payload_drop_path_mm3": 0,
+  "release_pin_mm3": 0,
+  "safety_pin_mm3": 0,
+  "release_pin_travel_mm": 19.8,
+  "release_pin_travel_needed_mm": 14.5,
+  "first_and_double_pack_loading_ok": true,
+  "tail_servo_mm3": 0,
+  "aileron_pocket_clearance_mm": [
+   4,
+   2.0
+  ],
+  "motor_plate_covers_rotor": true,
+  "pushrod_clearance_mm": {
+   "elevator": 9.8,
+   "rudder": 11.8
+  },
+  "rudder_rod_above_tailplane_mm": 20.8,
+  "section_stress_MPa": {
+   "287": 2.88,
+   "335": 2.21,
+   "365": 1.29,
+   "385": 1.46,
+   "405": 1.57,
+   "425": 1.62,
+   "445": 1.57
+  },
+  "pushrod_load_N": 5.4,
+  "pushrod_buckling_N": 19.0,
+  "aileron_servo_torque_Nm": 0.125,
+  "wing_bolt_load_N": 17.7
+ },
+ "mass_check": {
+  "wing_shell": {
+   "cad_kg": 0.4104,
+   "config_kg": 0.408
+  },
+  "fuselage": {
+   "cad_kg": 0.1889,
+   "config_kg": 0.192
+  },
+  "boom_tail": {
+   "cad_kg": 0.1113,
+   "config_kg": 0.109
+  }
+ },
+ "battery": {
+  "single": {
+   "x_np": 0.3123685677177326,
+   "x_batt": 0.18091313388232683,
+   "x_batt_ideal": 0.18091313388232683,
+   "x_cg": 0.28736856771773256,
+   "static_margin": 0.1250000000000001,
+   "in_range": true
+  },
+  "double": {
+   "x_np": 0.3123685677177326,
+   "x_batt": 0.21784630657665593,
+   "x_batt_ideal": 0.21784630657665593,
+   "x_cg": 0.28236856771773255,
+   "static_margin": 0.15000000000000013,
+   "in_range": true
+  },
+  "first_flight": {
+   "x_np": 0.3123685677177326,
+   "x_batt": 0.12573495698883222,
+   "x_batt_ideal": 0.12573495698883222,
+   "x_cg": 0.2773685677177326,
+   "static_margin": 0.17499999999999988,
+   "in_range": true
+  }
+ }
+}

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ornithopter-1 in 3D</title>
+<meta name="claude:search" content="Interactive 3D model of Ornithopter-1, a 2 m fixed-wing autonomous drone. Rotate and zoom it, pull it apart with a slider, make the skin see-through, hide groups of parts, and tap a part to see its name. CAD viewer with an exploded view on a sky-blue ground.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&family=Barlow:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#9fd0ea,#2b5a78);--ink:light-dark(#0d2433,#eaf4fa);--hot:light-dark(#b93414,#ffb199);--pane:light-dark(#d5ebf6,#173447)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Barlow,system-ui,sans-serif;height:100dvh;display:grid;grid-template-rows:minmax(0,1fr) auto;overflow:hidden}
+main{position:relative}canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+header{position:absolute;left:20px;top:14px;right:20px;pointer-events:none}
+h1{font:600 clamp(32px,6vw,50px)/1 "Barlow Condensed",sans-serif;margin:0}header p{margin:4px 0 0}
+#part{position:absolute;left:20px;bottom:14px;margin:0;font-weight:500;color:var(--hot);font-size:18px;pointer-events:none}
+form{background:var(--pane);padding:12px 20px 16px;display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center}
+fieldset{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px}
+button,.t{font:500 16px Barlow,system-ui,sans-serif;color:var(--ink);background:none;border:0;min-height:44px;padding:0 12px;border-radius:6px;display:flex;align-items:center;gap:7px;cursor:pointer}
+button:hover,.t:hover{background:var(--bg)}:focus-visible{outline:3px solid var(--hot);outline-offset:1px}
+input{accent-color:var(--hot)}.t input{width:18px;height:18px}
+.r{display:flex;align-items:center;gap:12px;min-height:44px;flex:1 1 240px;font-weight:500}.r input{flex:1;height:32px}
+@media(max-width:600px){form{padding:8px 10px;gap:2px 12px}button,.t{padding:0 8px}header{left:14px}#part{left:14px}}
+</style></head><body>
+<main><canvas id="c" aria-label="3D model of the aircraft. Drag to rotate, scroll or pinch to zoom."></canvas>
+<header><h1>Ornithopter-1</h1><p id="sub">Loading the model</p></header><p id="part" aria-live="polite"></p></main>
+<form><label class="r" for="ex">Pull apart<input id="ex" type="range" min="0" max="100" value="0"></label>
+<fieldset id="views" aria-label="View"></fieldset><fieldset id="groups" aria-label="Show"></fieldset></form>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script src="mesh.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),M=window.MESH,cv=$('c');
+if(!window.THREE||!THREE.OrbitControls||!M){$('sub').textContent='The 3D model could not load. Check your connection and reload the page.';throw Error('load')}
+let r;try{r=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true})}catch(e){$('sub').textContent='This browser cannot show 3D graphics.';throw e}
+r.setPixelRatio(Math.min(devicePixelRatio,2));r.outputEncoding=THREE.sRGBEncoding;
+const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(32,1,10,20000);cam.up.set(0,0,1);
+scene.add(new THREE.HemisphereLight(0xffffff,0x8fa3b0,.72));
+for(const[x,y,z,i]of[[-600,-900,1400,.5],[900,1200,300,.18],[-300,500,-1200,.16]]){const l=new THREE.DirectionalLight(0xffffff,i);l.position.set(x,y,z);scene.add(l)}
+const bytes=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)).buffer,mid=[0,1,2].map(i=>(M.lo[i]+M.hi[i])/2);
+// where each part goes when pulled apart (mm): aft, sideways, up
+const move=(p,c)=>{const n=p.name,s=Math.sign(Math.round(c[1]));
+ if(p.group=='wing'||p.group=='ailerons'||/spar|joiner/i.test(n)||/^Aileron/.test(n)){const a=/^Aileron \d/.test(n)?90:0,d=/spar|joiner/i.test(n)?-70:/servo|horn|pushrod/i.test(n)?-60:0;return[a,c[1]*.22,340+d]}
+ return /Wing bolt/.test(n)?[0,0,430]:n=='Battery hatch'?[-60,0,220]:n=='Battery'?[-40,0,150]:n=='Battery foam'?[-40,0,75]:
+ /cover/.test(n)?[0,0,-260]:n=='Camera'?[0,0,-150]:n=='GPS and compass'?[60,0,110]:p.group=='electronics'?[0,s*0,-130]:
+ /^Payload/.test(n)?[0,0,-330]:n=='Release mechanism'?[0,0,-150]:n=='Release pin'?[-70,0,-150]:n=='Release servo'?[0,-120,-150]:/^Safety/.test(n)?[0,150,0]:
+ /Propeller/.test(n)?[-260,0,0]:n=='Motor'?[-170,0,0]:n=='Motor plate'?[-100,0,0]:/Belly/.test(n)?[0,s*50,-60]:
+ n=='Front fuselage'?[-40,0,0]:n=='Rear fuselage'?[50,0,0]:/Elevator servo|Rudder servo/.test(n)?[50,s*90,0]:
+ n=='Tail boom'||/guide/.test(n)?[150,0,0]:/pushrod$/.test(n)?[150,s*50,30]:n=='Tail mount'?[220,0,-50]:n=='Tailplane'?[220,0,40]:n=='Elevator'?[300,0,40]:n=='Elevator horn'?[300,0,-40]:n=='Fin bracket'?[220,0,100]:n=='Fin'?[220,0,190]:n=='Rudder'?[300,0,190]:n=='Rudder horn'?[300,-60,190]:[0,0,0]};
+const parts=M.parts.map(p=>{
+ const q=new Uint16Array(bytes(p.v)),b=bytes(p.t),t=p.n>65535?new Uint32Array(b):new Uint16Array(b),v=new Float32Array(t.length*3);
+ for(let i=0;i<t.length;i++)for(let k=0;k<3;k++)v[i*3+k]=M.lo[k]+q[t[i]*3+k]/65535*(M.hi[k]-M.lo[k])-mid[k];
+ // face normals, smoothed across edges flatter than 30 degrees
+ const N=new Float32Array(v.length),F=[],at=new Map();
+ for(let f=0;f<v.length;f+=9){const a=[v[f+3]-v[f],v[f+4]-v[f+1],v[f+5]-v[f+2]],c=[v[f+6]-v[f],v[f+7]-v[f+1],v[f+8]-v[f+2]];F.push([a[1]*c[2]-a[2]*c[1],a[2]*c[0]-a[0]*c[2],a[0]*c[1]-a[1]*c[0]])}
+ const key=i=>v[i*3].toFixed(1)+','+v[i*3+1].toFixed(1)+','+v[i*3+2].toFixed(1),L=a=>Math.hypot(...a)||1e-9;
+ for(let i=0;i<t.length;i++){const k=key(i);at.has(k)||at.set(k,[]);at.get(k).push(i/3|0)}
+ for(let i=0;i<t.length;i++){const a=F[i/3|0],la=L(a),s=[0,0,0];for(const j of at.get(key(i))){const c=F[j];if((a[0]*c[0]+a[1]*c[1]+a[2]*c[2])>.866*la*L(c))for(let k=0;k<3;k++)s[k]+=c[k]}const l=L(s);for(let k=0;k<3;k++)N[i*3+k]=s[k]/l}
+ const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(v,3));g.setAttribute('normal',new THREE.BufferAttribute(N,3));g.computeBoundingBox();
+ const c=g.boundingBox.getCenter(new THREE.Vector3()).toArray(),m=new THREE.Mesh(g,new THREE.MeshStandardMaterial({color:new THREE.Color(p.color).convertSRGBToLinear(),roughness:.62,metalness:.05,side:THREE.DoubleSide,emissive:0xb93414,emissiveIntensity:0}));
+ const w=c.map((x,i)=>x+mid[i]);m.userData={name:p.name,group:p.group,to:new THREE.Vector3(...move(p,w))};scene.add(m);return m});
+const ctl=new THREE.OrbitControls(cam,cv);ctl.enableDamping=!matchMedia('(prefers-reduced-motion:reduce)').matches;ctl.minDistance=250;ctl.maxDistance=9000;
+let ex=0,pick=null;const show=new Set(M.parts.map(p=>p.group));show.add('skin').add('on').add('tail').add('power');
+const paint=()=>{for(const m of parts){const u=m.userData,skin=/^(wing|fuselage|covers|ailerons|tail)$/.test(u.group);m.visible=show.has(u.group=='structure'||u.group=='controls'?(/spar|joiner|bolt|^Aileron/i.test(u.name)?'wing':'on'):u.group);m.position.copy(u.to).multiplyScalar(ex);const clear=skin&&!show.has('skin');m.material.transparent=clear;m.material.opacity=clear?.16:1;m.material.depthWrite=!clear;m.material.needsUpdate=true;m.material.emissiveIntensity=m==pick?.55:0}};
+const VIEWS={Whole:[-.75,-.8,.5],Top:[-.02,0,1],Side:[0,-1,.04],Front:[-1,0,.06],Below:[-.55,.6,-.7],Inside:[-.35,-1,.35]};
+let dir=VIEWS.Whole;
+const frame=(only=()=>true)=>{const d=new THREE.Vector3(...dir).normalize(),box=new THREE.Box3(),bs=parts.filter(m=>m.visible&&only(m)).map(m=>new THREE.Box3().setFromObject(m));for(const b of bs)box.union(b);if(box.isEmpty())return;const c=box.getCenter(new THREE.Vector3());
+ cam.position.copy(d);cam.lookAt(0,0,0);cam.updateMatrixWorld();const X=new THREE.Vector3(),Y=new THREE.Vector3(),Z=new THREE.Vector3();cam.matrixWorld.extractBasis(X,Y,Z);const h=Math.tan(cam.fov*Math.PI/360),q=new THREE.Vector3();let D=0;
+ for(const b of bs)for(let i=0;i<8;i++){q.set(i&1?b.max.x:b.min.x,i&2?b.max.y:b.min.y,i&4?b.max.z:b.min.z).sub(c);const z=q.dot(Z);D=Math.max(D,z+Math.abs(q.dot(X))/(h*cam.aspect),z+Math.abs(q.dot(Y))/(h*.8))}
+ cam.position.copy(c).addScaledVector(d,D*1.04);ctl.target.copy(c);ctl.update()};
+$('views').innerHTML=Object.keys(VIEWS).map(k=>`<button type="button" id="v-${k}">${k}</button>`).join('');
+for(const k in VIEWS)$('v-'+k).onclick=()=>{dir=VIEWS[k];const on={skin:k!='Inside',wing:k!='Inside'};if(k=='Inside'||k=='Whole')for(const g in on)if($('g-'+g).checked!=on[g])$('g-'+g).click();frame(k=='Inside'?m=>/electronics|payload|power/.test(m.userData.group):undefined)};
+const G=[['skin','Solid skin'],['wing','Wing'],['fuselage','Fuselage'],['covers','Covers'],['electronics','Electronics'],['payload','Payload']];
+$('groups').innerHTML=G.map(([k,t])=>`<label class="t" for="g-${k}"><input id="g-${k}" type="checkbox" checked>${t}</label>`).join('');
+for(const[k]of G)$('g-'+k).onchange=e=>{for(const g of k=='wing'?['wing','ailerons']:[k])show[e.target.checked?'add':'delete'](g);paint()};
+$('ex').oninput=e=>{ex=e.target.value/100;paint()};$('ex').onchange=()=>frame();
+let down;cv.addEventListener('pointerdown',e=>down=[e.clientX,e.clientY]);
+cv.addEventListener('pointerup',e=>{if(!down||Math.hypot(e.clientX-down[0],e.clientY-down[1])>6)return;const b=cv.getBoundingClientRect(),ray=new THREE.Raycaster();ray.setFromCamera({x:(e.clientX-b.left)/b.width*2-1,y:1-(e.clientY-b.top)/b.height*2},cam);
+ const hit=ray.intersectObjects(parts.filter(m=>m.visible)),h=hit.find(x=>!x.object.material.transparent)||hit[0];pick=h?h.object:null;$('part').textContent=pick?pick.userData.name:'';paint()});
+document.querySelector('form').onsubmit=e=>e.preventDefault();
+let first=true;const size=()=>{const w=cv.clientWidth,h=cv.clientHeight;if(!w||!h)return;r.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();if(first){first=false;frame()}};
+const ro=new ResizeObserver(size);ro.observe(cv);paint();size();
+$('sub').textContent='2.0 m wingspan, 1.71 kg. Drag to rotate, tap a part to name it.';
+const loop=()=>{ctl.update();r.render(scene,cam);requestAnimationFrame(loop)};loop();
+window.view={cam,ctl,parts,frame};
+}
+</script></body></html>

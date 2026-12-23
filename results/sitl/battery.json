@@ -1,0 +1,157 @@
+{
+ "passed": true,
+ "seconds_to_rtl": 10.123333333324126,
+ "name": "battery",
+ "crashed": false,
+ "drop": null,
+ "max_radius": 167.39171529237686,
+ "max_height": 61.84932058275724,
+ "min_airspeed": 12.1903736489711,
+ "events": [
+  [
+   3.8,
+   "Flight plan received"
+  ],
+  [
+   4.1,
+   "MODE RTL"
+  ],
+  [
+   4.1,
+   "MODE FBWA"
+  ],
+  [
+   8.8,
+   "Arm: Accels inconsistent"
+  ],
+  [
+   8.8,
+   "Arm: AHRS: waiting for home"
+  ],
+  [
+   8.8,
+   "Arm: Fence requires position"
+  ],
+  [
+   9.1,
+   "GPS 1: probing for u-blox at 230400 baud"
+  ],
+  [
+   9.1,
+   "GPS 1: detected u-blox"
+  ],
+  [
+   10.3,
+   "EKF3 IMU0 initialised"
+  ],
+  [
+   10.3,
+   "EKF3 IMU1 initialised"
+  ],
+  [
+   12.2,
+   "EKF3 IMU0 tilt alignment complete"
+  ],
+  [
+   12.2,
+   "EKF3 IMU1 tilt alignment complete"
+  ],
+  [
+   12.3,
+   "EKF3 IMU0 MAG0 initial yaw alignment complete"
+  ],
+  [
+   12.3,
+   "EKF3 IMU1 MAG0 initial yaw alignment complete"
+  ],
+  [
+   15.8,
+   "Arm: Gyros inconsistent"
+  ],
+  [
+   20.5,
+   "EKF3 IMU0 origin set"
+  ],
+  [
+   20.5,
+   "EKF3 IMU1 origin set"
+  ],
+  [
+   20.5,
+   "EKF3 IMU0 is using GPS"
+  ],
+  [
+   20.6,
+   "EKF3 IMU1 is using GPS"
+  ],
+  [
+   20.6,
+   "AHRS: EKF3 active"
+  ],
+  [
+   20.6,
+   "Field Elevation Set: 584m"
+  ],
+  [
+   22.8,
+   "Arm: Gyros inconsistent"
+  ],
+  [
+   29.8,
+   "Max Alt and Circle fences auto-enabled"
+  ],
+  [
+   29.8,
+   "Throttle armed"
+  ],
+  [
+   31.7,
+   "Autoland direction= 0"
+  ],
+  [
+   40.7,
+   "MODE AUTO"
+  ],
+  [
+   40.7,
+   "Mission: 1 SetServo"
+  ],
+  [
+   40.7,
+   "Mission: 3 LoitAltitude"
+  ],
+  [
+   40.8,
+   "Mission: 2 ChangeSpeed"
+  ],
+  [
+   40.8,
+   "Set airspeed 13 m/s"
+  ],
+  [
+   70.3,
+   "Loiter to alt complete"
+  ],
+  [
+   70.3,
+   "Mission: 4 ChangeSpeed"
+  ],
+  [
+   70.3,
+   "Set airspeed 15 m/s"
+  ],
+  [
+   70.3,
+   "Mission: 5 WP"
+  ],
+  [
+   75.9,
+   "MODE RTL"
+  ],
+  [
+   75.9,
+   "Battery 1 is low 16.19V used 87 mAh"
+  ]
+ ],
+ "log_dir": "sitl_battery_0ct16mq1"
+}

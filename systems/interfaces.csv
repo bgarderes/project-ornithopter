@@ -1,0 +1,12 @@
+id,from,to,type,definition
+I1,Battery,ESC and power sensor,Power,"4S, 12.0-16.8 V, XT60"
+I2,Flight controller,ESC,Signal,"PWM on output 1. Output 2 shares its timer, so leave it unused"
+I3,Flight controller,"Aileron L/R, elevator, rudder servos",Signal+power,"50 Hz PWM: ailerons 3 and 4, elevator 5, rudder 7. Servo supply set to 6 V"
+I4,Flight controller,Payload release servo,Signal,PWM on output 6; default state is locked
+I5,GPS/compass,Flight controller,UART+I2C,GPS on UART3. Compass at least 10 cm from power wires
+I6,Airspeed sensor,Flight controller,I2C,Deferred until after the first flights. Pitot in clean flow outside prop wash
+I7,Receiver,Flight controller,UART,Receiver on UART1. Control link plus telemetry; failsafe configured at both ends
+I8,Camera,Airframe,Mechanical,Downward view with soft mount; interval timer independent of autopilot
+I9,Wing,Fuselage,Mechanical,Wing sits on a shaped saddle; four M3 nylon bolts into trapped nuts; bolts shear in a crash
+I10,Payload,Release bay,Mechanical,"100 g soft payload on the CG, 60 x 60 x 23 mm with a cord loop; 3 mm release pin; separate 3 mm safety pin through both walls"
+I11,Remote ID module,Airframe,Mechanical,Not fitted; space reserved behind the camera. Self-powered; clear of carbon parts

@@ -1,0 +1,223 @@
+{
+ "wing": {
+  "expected": {
+   "GJ": 15.929316985135639,
+   "elastic_axis": 0.32823956222315126,
+   "divergence_ms": 63.49177356945618,
+   "flutter_ms": 45.085293683771624,
+   "bending_hz": 8.395157177874179,
+   "twist_hz": 35.34268919102088
+  },
+  "pessimistic": {
+   "GJ": 4.216017341117503,
+   "elastic_axis": 0.3,
+   "divergence_ms": 40.859992204773995,
+   "flutter_ms": 20.029997572029004,
+   "bending_hz": 8.395157177874179,
+   "twist_hz": 17.66802344028117
+  }
+ },
+ "launch": {
+  "still": {
+   "4": {
+    "ok": false,
+    "lowest_m": 0.0,
+    "seconds_to_safe_speed": 0.9400000000000007
+   },
+   "5": {
+    "ok": false,
+    "lowest_m": 0.72,
+    "seconds_to_safe_speed": 0.93
+   },
+   "6": {
+    "ok": true,
+    "lowest_m": 1.53,
+    "seconds_to_safe_speed": 0.92
+   },
+   "7": {
+    "ok": true,
+    "lowest_m": 1.8,
+    "seconds_to_safe_speed": 0.85
+   },
+   "8": {
+    "ok": true,
+    "lowest_m": 1.8,
+    "seconds_to_safe_speed": 0.69
+   },
+   "9": {
+    "ok": true,
+    "lowest_m": 1.8,
+    "seconds_to_safe_speed": 0.41
+   }
+  },
+  "late_throttle": {
+   "4": {
+    "ok": false,
+    "lowest_m": 0.0,
+    "seconds_to_safe_speed": null
+   },
+   "5": {
+    "ok": false,
+    "lowest_m": 0.0,
+    "seconds_to_safe_speed": null
+   },
+   "6": {
+    "ok": false,
+    "lowest_m": 0.0,
+    "seconds_to_safe_speed": null
+   },
+   "7": {
+    "ok": false,
+    "lowest_m": 0.0,
+    "seconds_to_safe_speed": 1.31
+   },
+   "8": {
+    "ok": true,
+    "lowest_m": 1.8,
+    "seconds_to_safe_speed": 1.48
+   },
+   "9": {
+    "ok": true,
+    "lowest_m": 1.8,
+    "seconds_to_safe_speed": 1.53
+   }
+  },
+  "headwind_3": {
+   "4": {
+    "ok": true,
+    "lowest_m": 1.77,
+    "seconds_to_safe_speed": 0.83
+   },
+   "5": {
+    "ok": true,
+    "lowest_m": 1.8,
+    "seconds_to_safe_speed": 0.67
+   },
+   "6": {
+    "ok": true,
+    "lowest_m": 1.8,
+    "seconds_to_safe_speed": 0.41
+   },
+   "7": {
+    "ok": true,
+    "lowest_m": 1.8,
+    "seconds_to_safe_speed": 0.01
+   },
+   "8": {
+    "ok": true,
+    "lowest_m": 1.8,
+    "seconds_to_safe_speed": 0.01
+   },
+   "9": {
+    "ok": true,
+    "lowest_m": 1.8,
+    "seconds_to_safe_speed": 0.01
+   }
+  },
+  "tailwind_1": {
+   "4": {
+    "ok": false,
+    "lowest_m": 0.0,
+    "seconds_to_safe_speed": null
+   },
+   "5": {
+    "ok": false,
+    "lowest_m": 0.0,
+    "seconds_to_safe_speed": 0.9550000000000007
+   },
+   "6": {
+    "ok": true,
+    "lowest_m": 0.84,
+    "seconds_to_safe_speed": 0.95
+   },
+   "7": {
+    "ok": true,
+    "lowest_m": 1.66,
+    "seconds_to_safe_speed": 0.95
+   },
+   "8": {
+    "ok": true,
+    "lowest_m": 1.8,
+    "seconds_to_safe_speed": 0.87
+   },
+   "9": {
+    "ok": true,
+    "lowest_m": 1.8,
+    "seconds_to_safe_speed": 0.69
+   }
+  }
+ },
+ "required_GJ": 8.0,
+ "landing_before": [
+  {
+   "sink": 1.0,
+   "g": 6.09683995922528,
+   "battery_load_N": 17.404709999999998,
+   "deck_stress_MPa": 4.56229548725329,
+   "spar_stress_MPa": 92.80073079149152,
+   "boom_stress_MPa": 28.947013004375265
+  },
+  {
+   "sink": 2.0,
+   "g": 21.38735983690112,
+   "battery_load_N": 61.05470999999999,
+   "deck_stress_MPa": 16.004267115542763,
+   "spar_stress_MPa": 325.5395640756201,
+   "boom_stress_MPa": 101.5444373591034
+  },
+  {
+   "sink": 2.5,
+   "g": 32.855249745158005,
+   "battery_load_N": 93.79221000000001,
+   "deck_stress_MPa": 24.585745836759873,
+   "spar_stress_MPa": 500.09368903871666,
+   "boom_stress_MPa": 155.9925056251496
+  }
+ ],
+ "landing": [
+  {
+   "sink": 1.0,
+   "g": 6.09683995922528,
+   "battery_load_N": 13.247567142857143,
+   "deck_stress_MPa": 1.5563401248657356,
+   "spar_stress_MPa": 92.80073079149152,
+   "boom_stress_MPa": 28.947013004375265
+  },
+  {
+   "sink": 2.0,
+   "g": 21.38735983690112,
+   "battery_load_N": 44.426138571428574,
+   "deck_stress_MPa": 5.219236204350161,
+   "spar_stress_MPa": 325.5395640756201,
+   "boom_stress_MPa": 101.5444373591034
+  },
+  {
+   "sink": 2.5,
+   "g": 32.855249745158005,
+   "battery_load_N": 67.81006714285714,
+   "deck_stress_MPa": 7.966408263963479,
+   "spar_stress_MPa": 500.09368903871666,
+   "boom_stress_MPa": 155.9925056251496
+  }
+ ],
+ "motor": {
+  "loiter": {
+   "battery_A": 1.5282994424767773,
+   "winding_A": 3.736967755529346,
+   "heat_W": 4.7109702250155285,
+   "rise_K_per_min_uncooled": 7.851617041692547
+  },
+  "climb_3ms": {
+   "battery_A": 8.88152831417197,
+   "winding_A": 12.214903323472964,
+   "heat_W": 22.927596810691316,
+   "rise_K_per_min_uncooled": 38.21266135115219
+  },
+  "full_throttle_static": {
+   "battery_A": 29.79488264186902,
+   "winding_A": 28.305138509775567,
+   "heat_W": 101.65816132873684,
+   "rise_K_per_min_uncooled": 169.43026888122807
+  }
+ }
+}
